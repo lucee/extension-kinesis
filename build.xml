@@ -76,7 +76,7 @@ start-bundles: false
     <!-- Compile ACF-Infinspan source -->
     <javac srcdir="${temp}" destdir="${build}" debug="true" debuglevel="lines,vars,source">
       <compilerarg value="--release"/>
-      <compilerarg value="8"/>
+      <compilerarg value="11"/>
       <classpath refid="classpath" />
     </javac>
   </target>
